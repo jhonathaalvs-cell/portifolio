@@ -1,19 +1,22 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wanderson Jhonatha | Frontend Developer</title>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@400;500;600&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@400;500;600&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <style>
         /* --- VARIÁVEIS MODERN CYBERPUNK --- */
         :root {
             --bg-dark: #050505;
             --bg-panel: #0f0f11;
             --accent-cyan: #00e5ff;
-            --accent-purple: #b300ff;
+            --accent-purple: #600886;
             --accent-yellow: #fcee0a;
             --text-primary: #f0f0f0;
             --text-secondary: #a0a0a0;
@@ -39,7 +42,9 @@
             background-size: 40px 40px;
         }
 
-        h1, h2, h3 {
+        h1,
+        h2,
+        h3 {
             font-family: var(--font-title);
             text-transform: uppercase;
             letter-spacing: 2px;
@@ -82,18 +87,24 @@
         .profile-container::before {
             content: '';
             position: absolute;
-            top: -5px; left: -5px; right: -5px; bottom: -5px;
+            top: -5px;
+            left: -5px;
+            right: -5px;
+            bottom: -5px;
             border-radius: 50%;
-            background: linear-gradient(45deg, var(--accent-cyan), var(--accent-purple), var(--accent-yellow));
+            background: linear-gradient(45deg, rgb(14, 171, 177), rgb(17, 173, 160), rgb(78, 204, 193));
             z-index: 1;
             animation: rotateRing 4s linear infinite;
             opacity: 0.8;
         }
-        
+
         .profile-container::after {
             content: '';
             position: absolute;
-            top: 2px; left: 2px; right: 2px; bottom: 2px;
+            top: 2px;
+            left: 2px;
+            right: 2px;
+            bottom: 2px;
             border-radius: 50%;
             background: var(--bg-dark);
             z-index: 1;
@@ -120,7 +131,7 @@
             max-width: 700px;
             background: var(--bg-panel);
             padding: 25px;
-            border-left: 4px solid var(--accent-purple);
+            border-left: 4px solid var(--accent-cyan);
             text-align: left;
             position: relative;
             overflow: hidden;
@@ -131,9 +142,11 @@
         .summary-box::before {
             content: '';
             position: absolute;
-            top: 0; left: -100%;
-            width: 50%; height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(179, 0, 255, 0.1), transparent);
+            top: 0;
+            left: -100%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(12, 51, 49, 0.171), transparent);
             animation: scan 3s infinite linear;
         }
 
@@ -163,8 +176,10 @@
         .section-title::after {
             content: '';
             position: absolute;
-            top: 50%; right: -40px;
-            width: 40px; height: 2px;
+            top: 50%;
+            right: -40px;
+            width: 40px;
+            height: 2px;
             background: var(--accent-cyan);
             box-shadow: 0 0 10px var(--accent-cyan);
         }
@@ -209,7 +224,10 @@
         /* --- MODAL DE HABILIDADE (ANIMAÇÃO DE MONTAGEM) --- */
         .modal-overlay {
             position: fixed;
-            top: 0; left: 0; right: 0; bottom: 0;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
             background: rgba(0, 0, 0, 0.8);
             backdrop-filter: blur(5px);
             display: flex;
@@ -246,14 +264,18 @@
         .modal-box::before {
             content: '';
             position: absolute;
-            top: 0; left: 0; width: 100%; height: 2px;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
             background: var(--accent-cyan);
             box-shadow: 0 0 15px var(--accent-cyan);
         }
 
         .close-btn {
             position: absolute;
-            top: 15px; right: 15px;
+            top: 15px;
+            right: 15px;
             background: none;
             border: none;
             color: var(--text-secondary);
@@ -279,7 +301,8 @@
             font-size: 1.1rem;
             opacity: 0;
             transform: translateY(10px);
-            transition: all 0.4s ease 0.3s; /* Atrasa para aparecer depois da caixa */
+            transition: all 0.4s ease 0.3s;
+            /* Atrasa para aparecer depois da caixa */
         }
 
         .modal-overlay.active #modal-desc {
@@ -291,7 +314,7 @@
         .projects-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-        padding-right: 100px;
+            padding-right: 100px;
             gap: 30px;
             margin-bottom: 80px;
         }
@@ -324,7 +347,8 @@
             height: 100%;
             object-fit: cover;
             transition: transform 0.5s ease, opacity 1s ease;
-            opacity: 0; /* Começa invisível para o fade-in */
+            opacity: 0;
+            /* Começa invisível para o fade-in */
         }
 
         .project-img img.loaded {
@@ -346,8 +370,15 @@
         }
 
         @keyframes pulse {
-            0%, 100% { opacity: 0.4; }
-            50% { opacity: 1; }
+
+            0%,
+            100% {
+                opacity: 0.4;
+            }
+
+            50% {
+                opacity: 1;
+            }
         }
 
         .project-info {
@@ -384,8 +415,10 @@
         .btn-link::before {
             content: '';
             position: absolute;
-            top: 0; left: -100%;
-            width: 100%; height: 100%;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
             background: var(--accent-yellow);
             z-index: -1;
             transition: all 0.3s ease;
@@ -447,50 +480,85 @@
 
         /* --- KEYFRAMES --- */
         @keyframes rotateRing {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
         }
 
         @keyframes slideDown {
-            from { opacity: 0; transform: translateY(-30px); }
-            to { opacity: 1; transform: translateY(0); }
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
 
         @keyframes scan {
-            0% { left: -100%; }
-            100% { left: 200%; }
+            0% {
+                left: -100%;
+            }
+
+            100% {
+                left: 200%;
+            }
         }
 
         @keyframes glitchClick {
-            0% { box-shadow: 0 0 0 var(--accent-yellow); transform: scale(1); }
-            50% { box-shadow: 0 0 20px var(--accent-yellow); transform: scale(0.95); background: #fff;}
-            100% { box-shadow: 0 0 50px var(--accent-yellow); transform: scale(1.1); opacity: 0; }
-        }
+            0% {
+                box-shadow: 0 0 0 var(--accent-yellow);
+                transform: scale(1);
+            }
 
+            50% {
+                box-shadow: 0 0 20px var(--accent-yellow);
+                transform: scale(0.95);
+                background: #fff;
+            }
+
+            100% {
+                box-shadow: 0 0 50px var(--accent-yellow);
+                transform: scale(1.1);
+                opacity: 0;
+            }
+        }
     </style>
 </head>
+
 <body>
 
     <div class="container">
-        
+
         <header class="hero">
             <div class="profile-container">
                 <img src="imagem.jpeg" alt="Wanderson Jhonatha" class="profile-pic">
             </div>
-            
+
             <h1>Wanderson Jhonatha</h1>
             <h2>// Desenvolvedor Frontend</h2>
-            
+
             <div class="summary-box">
                 <p>
-                    Sou um desenvolvedor Frontend em formação, apaixonado por criar experiências digitais modernas. Embora eu tenha começado a estudar tecnologia profissionalmente de forma mais intensa em 2026, minha fascinação por esse universo vem desde a infância, sempre querendo entender como as coisas funcionavam por trás das telas. 
+                    Sou um desenvolvedor Frontend em formação, apaixonado por criar experiências digitais modernas.
+                    Embora eu tenha começado a estudar tecnologia profissionalmente de forma mais intensa em 2026, minha
+                    fascinação por esse universo vem desde a infância, sempre querendo entender como as coisas
+                    funcionavam por trás das telas.
                     <br><br>
-                    Meu foco é dominar a criação de interfaces responsivas, com alto nível de interação, unindo design simples e estiloso a um código limpo. Estou sempre explorando novas formas de animar e dar vida a projetos web.
+                    Meu foco é dominar a criação de interfaces responsivas, com alto nível de interação, unindo design
+                    simples e estiloso a um código limpo. Estou sempre explorando novas formas de animar e dar vida a
+                    projetos web.
                 </p>
             </div>
 
             <div class="info-badges">
-                <span><i class="fa-solid fa-calendar-days"></i> 20 Anos</span>
+                <span><i class="fa-solid fa-calendar-days"></i> 21 Anos</span>
                 <span><i class="fa-solid fa-location-dot"></i> Grajaú - MA</span>
             </div>
         </header>
@@ -507,7 +575,7 @@
                 <button class="skill-btn" data-skill="js">
                     <i class="fa-brands fa-square-js"></i> JavaScript
                 </button>
-               
+
                 <button class="skill-btn" data-skill="git">
                     <i class="fa-brands fa-github"></i> Git / GitHub
                 </button>
@@ -517,28 +585,36 @@
         <section class="projects-section">
             <h2 class="section-title">Galeria de Projetos</h2>
             <div class="projects-grid">
-                
+
                 <div class="project-card">
-                    <div class="project-img auto-screenshot" data-url="https://jhonathaalvs-cell.github.io/Studio-Lumiere/">
+                    <div class="project-img auto-screenshot"
+                        data-url="https://jhonathaalvs-cell.github.io/Studio-Lumiere/">
                         <span class="loader-text">SYS_SCANNING...</span>
                     </div>
                     <div class="project-info">
                         <h3>Studio Lumière</h3>
-                        <p>Desenvolvimento do Studio Lumiere aplicando conceitos de Design Responsivo e Semântica. Utilizei ferramentas de IA para implementar camadas iniciais de JavaScript e Media Queries, focando na compreensão da estrutura lógica e adaptabilidade do layout.</p>
-                        <a href="https://jhonathaalvs-cell.github.io/Studio-Lumiere/" class="btn-link project-link" target="_blank">Acessar Sistema</a>
+                        <p>Desenvolvimento do Studio Lumiere aplicando conceitos de Design Responsivo e Semântica.
+                            Utilizei ferramentas de IA para implementar camadas iniciais de JavaScript e Media Queries,
+                            focando na compreensão da estrutura lógica e adaptabilidade do layout.</p>
+                        <a href="https://jhonathaalvs-cell.github.io/Studio-Lumiere/" class="btn-link project-link"
+                            target="_blank">Acessar Sistema</a>
                     </div>
                 </div>
 
                 <div class="project-card">
-                    <div class="project-img auto-screenshot" data-url="https://jhonathaalvs-cell.github.io/basquete-liga-local/index.html">
+                    <div class="project-img auto-screenshot"
+                        data-url="https://jhonathaalvs-cell.github.io/basquete-liga-local/index.html">
                         <span class="loader-text">SYS_SCANNING...</span>
                     </div>
                     <div class="project-info">
                         <h3>Basquete Liga Local</h3>
-                        <p>Este é um sistema criado para facilitar e dar uma dinaminca diferente nas ligas de Basquete de sua região, sistema conta com: login, cadastro, recuperação de senha, banco de dados, hub, liga, jogadores, perfil. 
+                        <p>Este é um sistema criado para facilitar e dar uma dinaminca diferente nas ligas de Basquete
+                            de sua região, sistema conta com: login, cadastro, recuperação de senha, banco de dados,
+                            hub, liga, jogadores, perfil.
                             Conta com um sistema de admin para gerenciar e criar ligas.
                         </p>
-                        <a href="https://jhonathaalvs-cell.github.io/basquete-liga-local/index.html" class="btn-link project-link" target="_blank">Acessar Sistema</a>
+                        <a href="https://jhonathaalvs-cell.github.io/basquete-liga-local/index.html"
+                            class="btn-link project-link" target="_blank">Acessar Sistema</a>
                     </div>
                 </div>
 
@@ -548,8 +624,10 @@
                     </div>
                     <div class="project-info">
                         <h3>gglevelnews</h3>
-                        <p>Este é um modelo de um BLOG de noticias de games, totalmente responsivo, leve é um design com a estetica gamer</p>
-                        <a href="https://gglevelnews.com/" class="btn-link project-link" target="_blank">Acessar Sistema</a>
+                        <p>Este é um modelo de um BLOG de noticias de games, totalmente responsivo, leve é um design com
+                            a estetica gamer</p>
+                        <a href="https://gglevelnews.com/" class="btn-link project-link" target="_blank">Acessar
+                            Sistema</a>
                     </div>
                 </div>
 
@@ -588,25 +666,25 @@
         // --- LOGICA DE SCREENSHOT AUTOMATICO ---
         function initScreenshots() {
             const containers = document.querySelectorAll('.auto-screenshot');
-            
+
             containers.forEach(container => {
                 const url = container.getAttribute('data-url');
                 // API Microlink para gerar o print
                 const apiUrl = `https://api.microlink.io?url=${encodeURIComponent(url)}&screenshot=true&meta=false&embed=screenshot.url`;
-                
+
                 const img = new Image();
                 img.src = apiUrl;
-                
+
                 img.onload = () => {
                     const loader = container.querySelector('.loader-text');
-                    if(loader) loader.remove();
+                    if (loader) loader.remove();
                     container.appendChild(img);
                     // Pequeno delay para a animação CSS de fade-in funcionar
                     setTimeout(() => img.classList.add('loaded'), 50);
                 };
             });
         }
-        
+
         // Inicia os prints ao carregar
         window.addEventListener('DOMContentLoaded', initScreenshots);
 
@@ -665,19 +743,19 @@
 
         // Fechar clicando fora da caixa
         modal.addEventListener('click', (e) => {
-            if(e.target === modal) {
+            if (e.target === modal) {
                 modal.classList.remove('active');
             }
         });
 
         // Lógica da animação de clique nos projetos
         const projectLinks = document.querySelectorAll('.project-link');
-        
+
         projectLinks.forEach(link => {
-            link.addEventListener('click', function(e) {
+            link.addEventListener('click', function (e) {
                 // Impede que abra instantaneamente
-                e.preventDefault(); 
-                
+                e.preventDefault();
+
                 const targetUrl = this.getAttribute('href');
                 const linkTarget = this.getAttribute('target');
 
@@ -687,8 +765,8 @@
                 // Espera a animação acabar (400ms) para redirecionar
                 setTimeout(() => {
                     this.classList.remove('clicking'); // Reseta
-                    if(targetUrl !== "#") {
-                        if(linkTarget === "_blank") {
+                    if (targetUrl !== "#") {
+                        if (linkTarget === "_blank") {
                             window.open(targetUrl, '_blank');
                         } else {
                             window.location.href = targetUrl;
@@ -699,4 +777,5 @@
         });
     </script>
 </body>
+
 </html>
